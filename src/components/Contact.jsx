@@ -31,7 +31,14 @@ export default function Contact() {
           </p>
 
           <div className="heroActions">
-            <a className="btn btn-primary" href={`mailto:${PROFILE.email}`}>Send an email</a>
+            <a
+  className="btn btn-primary"
+  href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(PROFILE.email)}`}
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  Send an email
+</a>
             <button type="button" className="btn btn-ghost" onClick={copyEmail}>
               <span aria-live="polite">{copied ? "Copied!" : "Copy email"}</span>
             </button>
